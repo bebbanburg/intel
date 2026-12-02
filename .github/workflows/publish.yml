@@ -41,6 +41,13 @@ jobs:
             -prev "https://github.com/$GITHUB_REPOSITORY/releases/latest/download" \
             -base "https://github.com/$GITHUB_REPOSITORY/releases/download/$tag"
 
+      # No release if a source URL is fetched twice, a bot pattern matches a real
+      # browser, or a well-known bot stops being recognised.
+      - name: Quality gate
+        run: |
+          cd core
+          BUNDLE_DIR="$GITHUB_WORKSPACE/out" go test ./internal/feeds -run TestBundleQuality -count=1 -v
+
       - name: Publish release
         run: |
           gh release create "$TAG" --draft --title "$TAG" --notes "$(sed -n 3p out/SOURCES.md)"
