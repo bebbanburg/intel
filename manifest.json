@@ -1,7 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-02T15:25:33Z",
- "base": "https://github.com/bebbanburg/intel/releases/download/data-20261202-1523",
+ "built": "2026-12-02T16:34:18Z",
+ "base": "https://github.com/bebbanburg/intel/releases/download/data-20261202-1632",
  "feeds": {
   "abuseipdb-mirror": {
    "file": "abuseipdb-mirror.json.gz",
@@ -79,8 +79,8 @@
   },
   "arcjet-bots": {
    "file": "arcjet-bots.json.gz",
-   "sha256": "843161d7ea0b59983c0a1fec221eae844e5ec0c5f79a048c132caaf41548fb72",
-   "records": 885,
+   "sha256": "47281d1b2094eb48820a2c2d851433f8e4b2d44c199016990d19501ddc52aeab",
+   "records": 884,
    "fetched": "2026-12-02T15:19:50Z",
    "kind": "bots",
    "format": "arcjet",
@@ -122,15 +122,6 @@
    "kind": "bot_ip",
    "format": "auto",
    "url": "https://dash.cookiehub.com/scanner-ip/json"
-  },
-  "arcjet-developers-google-com-static-crawling-ipranges-common-crawlers-json": {
-   "file": "arcjet-developers-google-com-static-crawling-ipranges-common-crawlers-json.json.gz",
-   "sha256": "d74c1de76ebdb5335508689659eea8e9592639635dcc5b660733fcf061a94bd0",
-   "records": 317,
-   "fetched": "2026-12-02T15:21:29Z",
-   "kind": "bot_ip",
-   "format": "auto",
-   "url": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json"
   },
   "arcjet-developers-google-com-static-crawling-ipranges-special-crawlers-json": {
    "file": "arcjet-developers-google-com-static-crawling-ipranges-special-crawlers-json.json.gz",
@@ -176,15 +167,6 @@
    "kind": "bot_ip",
    "format": "auto",
    "url": "https://duckduckgo.com/duckassistbot.json"
-  },
-  "arcjet-duckduckgo-com-duckduckbot-json": {
-   "file": "arcjet-duckduckgo-com-duckduckbot-json.json.gz",
-   "sha256": "becf0b40417e48a600b9e3f816ae76e5871d1789410e1ae8cafa79491392926f",
-   "records": 486,
-   "fetched": "2026-12-02T15:21:30Z",
-   "kind": "bot_ip",
-   "format": "auto",
-   "url": "https://duckduckgo.com/duckduckbot.json"
   },
   "arcjet-geedo-com-product-search-product-search-ip-json": {
    "file": "arcjet-geedo-com-product-search-product-search-ip-json.json.gz",
@@ -312,15 +294,6 @@
    "format": "auto",
    "url": "https://s3.amazonaws.com/nr-synthetics-assets/nat-ip-dnsname/production/ip-ranges.json"
   },
-  "arcjet-search-developer-apple-com-applebot-json": {
-   "file": "arcjet-search-developer-apple-com-applebot-json.json.gz",
-   "sha256": "77e3da78fe34b465f7458a5f9e6234ddc1b7d4596669b66cac04acfeb3bec49f",
-   "records": 24,
-   "fetched": "2026-12-02T15:21:32Z",
-   "kind": "bot_ip",
-   "format": "auto",
-   "url": "https://search.developer.apple.com/applebot.json"
-  },
   "arcjet-search-isonai-com-bot-ips-json": {
    "file": "arcjet-search-isonai-com-bot-ips-json.json.gz",
    "sha256": "68dc57402bceda85559517ffff02d8d530b535db4bc4a078f95bcce4c190d974",
@@ -401,15 +374,6 @@
    "kind": "bot_ip",
    "format": "auto",
    "url": "https://watchfor.io/ips.json"
-  },
-  "arcjet-www-bing-com-toolbox-bingbot-json": {
-   "file": "arcjet-www-bing-com-toolbox-bingbot-json.json.gz",
-   "sha256": "8f8793a33757e7c1138bd7dc160341feb281454fa04f81905d778107f5468613",
-   "records": 29,
-   "fetched": "2026-12-02T15:21:35Z",
-   "kind": "bot_ip",
-   "format": "auto",
-   "url": "https://www.bing.com/toolbox/bingbot.json"
   },
   "arcjet-www-kimi-ai-policies-kimi-searchbot-json": {
    "file": "arcjet-www-kimi-ai-policies-kimi-searchbot-json.json.gz",
@@ -565,8 +529,8 @@
   },
   "crawler-user-agents": {
    "file": "crawler-user-agents.json.gz",
-   "sha256": "e31bfe8f21b4c20e55aeb5fb884ea9bb28c478a87fa48d08c99709f4b395d403",
-   "records": 1520,
+   "sha256": "0b5bb21f71980fd2833e753a5b36631d36cd1cdaf17b0bbe658a267c00794c6e",
+   "records": 1519,
    "fetched": "2026-12-02T15:19:50Z",
    "kind": "bots",
    "format": "crawler-user-agents",
@@ -581,16 +545,6 @@
    "kind": "traps",
    "format": "trap-lines",
    "url": "https://raw.githubusercontent.com/crowdsecurity/sec-lists/master/web/backdoors.txt",
-   "license": "MIT"
-  },
-  "crowdsec-bad-ua": {
-   "file": "crowdsec-bad-ua.json.gz",
-   "sha256": "145af074e08e80df2bb936d79418b06bb7fa26613d231affa9c719d408f6a803",
-   "records": 587,
-   "fetched": "2026-12-02T15:19:50Z",
-   "kind": "bots",
-   "format": "regex-lines",
-   "url": "https://raw.githubusercontent.com/crowdsecurity/sec-lists/master/web/bad_user_agents.regex.txt",
    "license": "MIT"
   },
   "crowdsec-log4j": {
@@ -692,16 +646,6 @@
    "format": "auto",
    "url": "https://digitalocean.com/geo/google.csv"
   },
-  "et-compromised": {
-   "file": "et-compromised.json.gz",
-   "sha256": "0463bad40b4bc3fa7054013c6e41176f38c450c880a78cb05745f8336e55918e",
-   "records": 577,
-   "fetched": "2026-12-02T15:20:02Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://rules.emergingthreats.net/blockrules/compromised-ips.txt",
-   "license": "ET open"
-  },
   "fastly": {
    "file": "fastly.json.gz",
    "sha256": "ca797ddcbfb5a008ca1e0dc20445639d32fb0dfed4e6f71c17b175cc1b60ae5b",
@@ -741,26 +685,6 @@
    "url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_abusers_30d.netset",
    "license": "per-source"
   },
-  "firehol-level1": {
-   "file": "firehol-level1.json.gz",
-   "sha256": "1f5c7df769145f79a893287f2f4db6245df72a7a59a9abc1c323f1497f8dfd54",
-   "records": 4631,
-   "fetched": "2026-12-02T15:20:04Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset",
-   "license": "per-source"
-  },
-  "firehol-level2": {
-   "file": "firehol-level2.json.gz",
-   "sha256": "9dbdcafb0d63c3d2463dc77015bd55dfc5eb8c0189fa7f952d9149300e07e156",
-   "records": 18719,
-   "fetched": "2026-12-02T15:20:04Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level2.netset",
-   "license": "per-source"
-  },
   "firehol-level3": {
    "file": "firehol-level3.json.gz",
    "sha256": "04d45a53ba14e785297cec2ef2ca4b3374ef8db955875a38c84d64ba2f898fe5",
@@ -789,16 +713,6 @@
    "kind": "ip",
    "format": "auto",
    "url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_proxies.netset",
-   "license": "per-source"
-  },
-  "firehol-webclient": {
-   "file": "firehol-webclient.json.gz",
-   "sha256": "3b721454f314eb410b57a3b19a785906dd1d4c033d43d087bf309b3bfa0ec6f0",
-   "records": 542,
-   "fetched": "2026-12-02T15:20:27Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_webclient.netset",
    "license": "per-source"
   },
   "firehol-webserver": {
@@ -830,234 +744,14 @@
    "format": "auto",
    "url": "https://www.gstatic.com/ipranges/cloud.json"
   },
-  "gluetun-airvpn": {
-   "file": "gluetun-airvpn.json.gz",
-   "sha256": "191310fbe1ac969c35e243b5f2daa3c4c9470cdf182e5c44c01f2948069ab42d",
-   "records": 1500,
-   "fetched": "2026-12-02T15:20:28Z",
+  "gluetun-servers": {
+   "file": "gluetun-servers.json.gz",
+   "sha256": "4056b66ae5d6afb015335dcfc840084f630fa4567fbea845f088065761fe88d8",
+   "records": 35348,
+   "fetched": "2026-12-02T16:33:40Z",
    "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/airvpn.json",
-   "license": "MIT"
-  },
-  "gluetun-cyberghost": {
-   "file": "gluetun-cyberghost.json.gz",
-   "sha256": "8fdfaa2c50bbaadfe94dad86669731aaf47724e8cde86b252999bc7830cba311",
-   "records": 3098,
-   "fetched": "2026-12-02T15:20:28Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/cyberghost.json",
-   "license": "MIT"
-  },
-  "gluetun-expressvpn": {
-   "file": "gluetun-expressvpn.json.gz",
-   "sha256": "78b361660a0ba3fb60ea3127b5ea1d6706c2ff5fe10fd0d7ec8d4cc8bf5d11f3",
-   "records": 453,
-   "fetched": "2026-12-02T15:20:28Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/expressvpn.json",
-   "license": "MIT"
-  },
-  "gluetun-fastestvpn": {
-   "file": "gluetun-fastestvpn.json.gz",
-   "sha256": "70575c5f51bdfd05e7675c9de904cd0ca9935960f2003e53ceb49de62536d61d",
-   "records": 133,
-   "fetched": "2026-12-02T15:20:28Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/fastestvpn.json",
-   "license": "MIT"
-  },
-  "gluetun-giganews": {
-   "file": "gluetun-giganews.json.gz",
-   "sha256": "b0f71fcc376c631c819e3ec2cf8df5a9225e6f11d637b72168f9133a6f4eb5f9",
-   "records": 73,
-   "fetched": "2026-12-02T15:20:28Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/giganews.json",
-   "license": "MIT"
-  },
-  "gluetun-hidemyass": {
-   "file": "gluetun-hidemyass.json.gz",
-   "sha256": "63878f3a691a4a502ac857823ed695e13cd7810427e3398e68356e820271a606",
-   "records": 734,
-   "fetched": "2026-12-02T15:20:28Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/hidemyass.json",
-   "license": "MIT"
-  },
-  "gluetun-ipvanish": {
-   "file": "gluetun-ipvanish.json.gz",
-   "sha256": "49e3242deba4cc665b5a8b281f2090f031048e3929a17e98103cfb1f6b335fcf",
-   "records": 2099,
-   "fetched": "2026-12-02T15:20:29Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/ipvanish.json",
-   "license": "MIT"
-  },
-  "gluetun-ivpn": {
-   "file": "gluetun-ivpn.json.gz",
-   "sha256": "58413b62cb274113e204173c77c827971e7b9c73c37dad867435efbd275c8c9c",
-   "records": 178,
-   "fetched": "2026-12-02T15:20:29Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/ivpn.json",
-   "license": "MIT"
-  },
-  "gluetun-mullvad": {
-   "file": "gluetun-mullvad.json.gz",
-   "sha256": "39b0729cd3d64ee2b4f5ad8bf12f97a4124892e27b44e36708d26b3073ba9308",
-   "records": 1052,
-   "fetched": "2026-12-02T15:20:29Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/mullvad.json",
-   "license": "MIT"
-  },
-  "gluetun-nordvpn": {
-   "file": "gluetun-nordvpn.json.gz",
-   "sha256": "0564a39f3675ad46c77c46cfb4e49186c6fb0719293eb6059f2ef36675c266c5",
-   "records": 14132,
-   "fetched": "2026-12-02T15:20:29Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/nordvpn.json",
-   "license": "MIT"
-  },
-  "gluetun-ovpn": {
-   "file": "gluetun-ovpn.json.gz",
-   "sha256": "8a4cce7803ce3d23430130d8c4adc506c3091efdb98e1758a53d903c26c94035",
-   "records": 576,
-   "fetched": "2026-12-02T15:20:29Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/ovpn.json",
-   "license": "MIT"
-  },
-  "gluetun-pia": {
-   "file": "gluetun-pia.json.gz",
-   "sha256": "417bd7d22c7ad9a63cb6825d76a09a7c457aa64d7b45b6a89bd1a38adf8ccb3f",
-   "records": 4338,
-   "fetched": "2026-12-02T15:20:30Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/private%20internet%20access.json",
-   "license": "MIT"
-  },
-  "gluetun-privado": {
-   "file": "gluetun-privado.json.gz",
-   "sha256": "256b6a3c244764c1e21ff136d096d834e868072d6e0adadfb3f2560672d5374e",
-   "records": 164,
-   "fetched": "2026-12-02T15:20:30Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/privado.json",
-   "license": "MIT"
-  },
-  "gluetun-privatevpn": {
-   "file": "gluetun-privatevpn.json.gz",
-   "sha256": "4e406c9e526949df37ab3a9281194ba241aaca93737a8c6bcddef8367835b0fe",
-   "records": 145,
-   "fetched": "2026-12-02T15:20:30Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/privatevpn.json",
-   "license": "MIT"
-  },
-  "gluetun-protonvpn": {
-   "file": "gluetun-protonvpn.json.gz",
-   "sha256": "15a5c517931416205a1917867ba2fe2805ffe290a89216f0b53a753c70fa579d",
-   "records": 2672,
-   "fetched": "2026-12-02T15:20:30Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/protonvpn.json",
-   "license": "MIT"
-  },
-  "gluetun-purevpn": {
-   "file": "gluetun-purevpn.json.gz",
-   "sha256": "1780b7932ba7a2901b1a47ee04d12cf7900e726a7ff3d46a5ebe1baa03674314",
-   "records": 472,
-   "fetched": "2026-12-02T15:20:30Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/purevpn.json",
-   "license": "MIT"
-  },
-  "gluetun-slickvpn": {
-   "file": "gluetun-slickvpn.json.gz",
-   "sha256": "cfe21e31bd27f9cd51cec944fc88c076516ad83d750847c6fd716d7d36a6b8da",
-   "records": 26,
-   "fetched": "2026-12-02T15:20:30Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/slickvpn.json",
-   "license": "MIT"
-  },
-  "gluetun-surfshark": {
-   "file": "gluetun-surfshark.json.gz",
-   "sha256": "d5508063384cd310b6f12e60a71ec293aa86dd6e4016c09467e58408479a231b",
-   "records": 1609,
-   "fetched": "2026-12-02T15:20:30Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/surfshark.json",
-   "license": "MIT"
-  },
-  "gluetun-torguard": {
-   "file": "gluetun-torguard.json.gz",
-   "sha256": "1398e34ed02d29a1cdc716e1961b24c095b88651e22d922455dd15412a952c02",
-   "records": 419,
-   "fetched": "2026-12-02T15:20:31Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/torguard.json",
-   "license": "MIT"
-  },
-  "gluetun-vpnsecure": {
-   "file": "gluetun-vpnsecure.json.gz",
-   "sha256": "cc69ebf06fd5735abf86a6bbab314acefa757ef75f8baab90b6bb06c8fabc3d7",
-   "records": 56,
-   "fetched": "2026-12-02T15:20:31Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/vpnsecure.json",
-   "license": "MIT"
-  },
-  "gluetun-vpnunlimited": {
-   "file": "gluetun-vpnunlimited.json.gz",
-   "sha256": "c1afa177a2d8c240cc13068da81288d2b2bad6d5b4e65d3dbc23a8b22bfb1940",
-   "records": 254,
-   "fetched": "2026-12-02T15:20:31Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/vpn%20unlimited.json",
-   "license": "MIT"
-  },
-  "gluetun-vyprvpn": {
-   "file": "gluetun-vyprvpn.json.gz",
-   "sha256": "12c4e19a9cecdb7598c726e97595f0dcbe4b678179b97768bf7254fe33dff2c6",
-   "records": 73,
-   "fetched": "2026-12-02T15:20:31Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/vyprvpn.json",
-   "license": "MIT"
-  },
-  "gluetun-windscribe": {
-   "file": "gluetun-windscribe.json.gz",
-   "sha256": "98563a8f65d0d8f0d7bcb48bef066f8f00a543f21cc059d3d2474af452f95127",
-   "records": 1092,
-   "fetched": "2026-12-02T15:20:31Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/qdm12/gluetun-servers/main/pkg/servers/windscribe.json",
+   "format": "json-tar",
+   "url": "https://codeload.github.com/qdm12/gluetun-servers/tar.gz/refs/heads/main",
    "license": "MIT"
   },
   "greensnow": {
@@ -1089,26 +783,6 @@
    "format": "auto",
    "url": "https://mask-api.icloud.com/egress-ip-ranges.csv",
    "license": "Apple"
-  },
-  "ipdeny-geo-v4": {
-   "file": "ipdeny-geo-v4.json.gz",
-   "sha256": "493c3f1a701e51fe3ff9a22c5bd03624906db6a0f6b23fc6f3bbbbc4b5ec65b9",
-   "records": 264199,
-   "fetched": "2026-12-02T15:20:36Z",
-   "kind": "geo",
-   "format": "geo-tar",
-   "url": "https://www.ipdeny.com/ipblocks/data/countries/all-zones.tar.gz",
-   "license": "ipdeny.com (free use, see their copyright notice)"
-  },
-  "ipdeny-geo-v6": {
-   "file": "ipdeny-geo-v6.json.gz",
-   "sha256": "c5d2bd29e451242279db05bb300ee723b0da9e83947e44578d56b726201291a5",
-   "records": 70988,
-   "fetched": "2026-12-02T15:20:37Z",
-   "kind": "geo",
-   "format": "geo-tar",
-   "url": "https://www.ipdeny.com/ipv6/ipaddresses/blocks/ipv6-all-zones.tar.gz",
-   "license": "ipdeny.com (free use, see their copyright notice)"
   },
   "ips-applebot": {
    "file": "ips-applebot.json.gz",
@@ -1145,16 +819,6 @@
    "kind": "bot_ip",
    "format": "auto",
    "url": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json"
-  },
-  "ipsum-3": {
-   "file": "ipsum-3.json.gz",
-   "sha256": "8e0f1d800d092d0d0c333a750e9d0d90478f8a04a05fc3b7a58be60eed23e345",
-   "records": 16930,
-   "fetched": "2026-12-02T15:20:38Z",
-   "kind": "ip",
-   "format": "ipsum",
-   "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
-   "license": "Unlicense"
   },
   "iptoasn-v4": {
    "file": "iptoasn-v4.json.gz",
@@ -1216,16 +880,6 @@
    "url": "https://raw.githubusercontent.com/ipverse/bot-ip-blocks/master/monitoring.json",
    "license": "CC0-1.0"
   },
-  "is-vpn": {
-   "file": "is-vpn.json.gz",
-   "sha256": "f45a233062ed4c5b125cc7c434ee89e175408e6721f4c62f860b8f93d3ce6b77",
-   "records": 90898,
-   "fetched": "2026-12-02T15:20:50Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/josephrocca/is-vpn/main/vpn-or-datacenter-ipv4-ranges.txt",
-   "license": "MIT"
-  },
   "ja3er-archive-2022-01": {
    "file": "ja3er-archive-2022-01.json.gz",
    "sha256": "474097f029ff6b4b453763983f7fb3c359d2527aad57ace079e72348dd491abd",
@@ -1245,16 +899,6 @@
    "format": "ja4db",
    "url": "https://web.archive.org/web/20251203141851if_/https://ja4db.com/api/download/",
    "license": "FoxIO ja4db (free export at capture time)"
-  },
-  "jhassine-datacenters": {
-   "file": "jhassine-datacenters.json.gz",
-   "sha256": "9fd0a8df9e3d6dbb0e46b3b2f9c48bfe63d108d52c472e6c2faf376234433426",
-   "records": 58516,
-   "fetched": "2026-12-02T15:21:14Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/jhassine/server-ip-addresses/master/data/datacenters.txt",
-   "license": "MIT"
   },
   "linode": {
    "file": "linode.json.gz",
@@ -1287,22 +931,12 @@
   },
   "nginx-bad-bots": {
    "file": "nginx-bad-bots.json.gz",
-   "sha256": "754acdde7d93aab60399a877a45d9d7126092ebfdc49d2b1dccffda39900d03e",
-   "records": 699,
+   "sha256": "810bf9ea41a62cec5a0b22bd1d2dfea0edd7e8e497bf0db988f82d80d6cdd0ae",
+   "records": 697,
    "fetched": "2026-12-02T15:19:50Z",
    "kind": "bots",
    "format": "regex-lines",
    "url": "https://raw.githubusercontent.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/master/_generator_lists/bad-user-agents.list",
-   "license": "MIT"
-  },
-  "nginx-bad-ips": {
-   "file": "nginx-bad-ips.json.gz",
-   "sha256": "088a855740f27cfa5c93d6dc6b4059c72919b073c52df267cea90385ad633dad",
-   "records": 10000,
-   "fetched": "2026-12-02T15:21:15Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/master/_generator_lists/bad-ip-addresses.list",
    "license": "MIT"
   },
   "oracle-cloud": {
@@ -1313,106 +947,6 @@
    "kind": "ip",
    "format": "auto",
    "url": "https://docs.oracle.com/en-us/iaas/tools/public_ip_ranges.json"
-  },
-  "osvpn-airvpn": {
-   "file": "osvpn-airvpn.json.gz",
-   "sha256": "87e9f89d1d888c639e767fba00bea63fa5f9929840840b4c85c732d1cd7de3aa",
-   "records": 1968,
-   "fetched": "2026-12-02T15:21:15Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/airvpn.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-ivpn": {
-   "file": "osvpn-ivpn.json.gz",
-   "sha256": "3838c22d3c998627cb1b0846f5c0793626bb2cc2be903c79a0118aa0a63cb26b",
-   "records": 267,
-   "fetched": "2026-12-02T15:21:15Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/ivpn.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-mullvad": {
-   "file": "osvpn-mullvad.json.gz",
-   "sha256": "2a44b79b732e3569c370b20c06e4a6ff1134affd429932e64ea49dbbac3981aa",
-   "records": 1128,
-   "fetched": "2026-12-02T15:21:15Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/mullvad.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-nordvpn": {
-   "file": "osvpn-nordvpn.json.gz",
-   "sha256": "5bf90e24c179b29232fe8b226b0d6a39379c31bda10362479813031b209abd03",
-   "records": 6798,
-   "fetched": "2026-12-02T15:21:16Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/nordvpn.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-ovpn": {
-   "file": "osvpn-ovpn.json.gz",
-   "sha256": "7399e7bcc37cfca61d17d8cbcb7e53932fd350d8ee2da98760635f1ba416721f",
-   "records": 96,
-   "fetched": "2026-12-02T15:21:16Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/ovpn.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-pia": {
-   "file": "osvpn-pia.json.gz",
-   "sha256": "31b51fa1f269cc98e4c2baf4664207075c3a8757cd81912e86d304c5e9e2509f",
-   "records": 1565,
-   "fetched": "2026-12-02T15:21:16Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/pia.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-protonvpn": {
-   "file": "osvpn-protonvpn.json.gz",
-   "sha256": "4d9cfc792b94719ae14dcaeb30a354cafaebb8ec7aefcc9234813ae4ce034de8",
-   "records": 1380,
-   "fetched": "2026-12-02T15:21:16Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/protonvpn.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-riseupvpn": {
-   "file": "osvpn-riseupvpn.json.gz",
-   "sha256": "afcc0c569a64e86927503c3e77fbcb7c00ff5e18944893d00816129465265c4d",
-   "records": 16,
-   "fetched": "2026-12-02T15:21:16Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/riseupvpn.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-surfshark": {
-   "file": "osvpn-surfshark.json.gz",
-   "sha256": "1e689fac44d7891c549ab93972a29b37abfc0a3117e18782ff4dbc8f553f3405",
-   "records": 282,
-   "fetched": "2026-12-02T15:21:16Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/surfshark.txt",
-   "license": "CC0-1.0"
-  },
-  "osvpn-windscribe": {
-   "file": "osvpn-windscribe.json.gz",
-   "sha256": "c476ab561cc36b85340ef142474fce0dbb3a3e9865ea140607baee9b2d7a21e1",
-   "records": 1089,
-   "fetched": "2026-12-02T15:21:16Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/Joe12387/open-source-vpn-ip-lists/master/windscribe.txt",
-   "license": "CC0-1.0"
   },
   "p0f": {
    "file": "p0f.json.gz",
@@ -1434,25 +968,6 @@
    "url": "https://pqcrypta.com/ja4/api.php?q=\u0026class=all\u0026tier=all\u0026sort=default",
    "license": "CC BY 4.0 (pqcrypta.com)"
   },
-  "protonvpn-exits": {
-   "file": "protonvpn-exits.json.gz",
-   "sha256": "d5e2d9d3a9d88c0eeb49ca1023b1ca069c1147489c43db0d97bb8c429d40581a",
-   "records": 2762,
-   "fetched": "2026-12-02T15:21:22Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/scriptzteam/ProtonVPN-VPN-IPs/main/exit_ips.txt"
-  },
-  "proxies-monosans": {
-   "file": "proxies-monosans.json.gz",
-   "sha256": "68d92844d48bf1484e491d2b9a0686d68c5b4b382f990c437eb3ca372e7d7693",
-   "records": 1355,
-   "fetched": "2026-12-02T15:21:22Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/all.txt",
-   "license": "MIT"
-  },
   "proxies-proxifly": {
    "file": "proxies-proxifly.json.gz",
    "sha256": "4910b996bcde30f20098b9f3f085789abe66876aa00290748e8dc411a2641861",
@@ -1461,36 +976,6 @@
    "kind": "ip",
    "format": "auto",
    "url": "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt",
-   "license": "MIT"
-  },
-  "proxies-thespeedx-http": {
-   "file": "proxies-thespeedx-http.json.gz",
-   "sha256": "34c621acf186d3816124cc4ee615634c836b3c8ff1568736b63e9fede5cfc365",
-   "records": 2125,
-   "fetched": "2026-12-02T15:21:22Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
-   "license": "MIT"
-  },
-  "proxies-thespeedx-socks4": {
-   "file": "proxies-thespeedx-socks4.json.gz",
-   "sha256": "ac487a2e0a477518b7c0b5144c5c0200f34417c7397868172543cd764fb2ff98",
-   "records": 2071,
-   "fetched": "2026-12-02T15:21:22Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks4.txt",
-   "license": "MIT"
-  },
-  "proxies-thespeedx-socks5": {
-   "file": "proxies-thespeedx-socks5.json.gz",
-   "sha256": "3c4bdf1ae3174f41b4f90476bac32fa2aac4f367bf2317672781dd4c77f72249",
-   "records": 1770,
-   "fetched": "2026-12-02T15:21:22Z",
-   "kind": "ip",
-   "format": "auto",
-   "url": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt",
    "license": "MIT"
   },
   "published-browsers": {
@@ -1513,16 +998,6 @@
    "url": "embed://recordings.jsonl",
    "license": "own data"
   },
-  "salesforce-ja3": {
-   "file": "salesforce-ja3.json.gz",
-   "sha256": "2b7c3b93ecc0121786eb69a4ab3da3c322ae393833ea37a823f59733e18570c4",
-   "records": 157,
-   "fetched": "2026-12-02T15:21:22Z",
-   "kind": "fingerprints",
-   "format": "salesforce-ja3",
-   "url": "https://raw.githubusercontent.com/salesforce/ja3/master/lists/osx-nix-ja3.csv",
-   "license": "BSD-3-Clause (salesforce)"
-  },
   "satori-tcp": {
    "file": "satori-tcp.json.gz",
    "sha256": "a8155436e0235c95bca0ee0c6c1efa30c499fb5ffbb217e93ae17c01de6050d6",
@@ -1531,16 +1006,6 @@
    "kind": "tcp",
    "format": "satori-tcp",
    "url": "https://raw.githubusercontent.com/Ringmast4r/Huginn-Muninn/main/Satori_Fingerprints/json/tcp.json",
-   "license": "GPL-2.0 (Satori)"
-  },
-  "satori-ua": {
-   "file": "satori-ua.json.gz",
-   "sha256": "9318d345845ac9e3e4e886e86e6c866783218196e91e7313128c1de5e494d416",
-   "records": 2300,
-   "fetched": "2026-12-02T15:19:51Z",
-   "kind": "bots",
-   "format": "satori-ua",
-   "url": "https://raw.githubusercontent.com/Ringmast4r/Huginn-Muninn/main/Satori_Fingerprints/json/webuseragent.json",
    "license": "GPL-2.0 (Satori)"
   },
   "spamhaus-asndrop": {
@@ -1630,16 +1095,6 @@
    "kind": "ip",
    "format": "auto",
    "url": "https://www.dan.me.uk/torlist/?exit"
-  },
-  "trisul-ja3": {
-   "file": "trisul-ja3.json.gz",
-   "sha256": "dcfe0dbbc2111c06de9ec99f69d57e8d7b1d1e6ba2c04509015d8f884b370f3e",
-   "records": 609,
-   "fetched": "2026-12-02T15:21:25Z",
-   "kind": "fingerprints",
-   "format": "trisul-ja3",
-   "url": "https://raw.githubusercontent.com/trisulnsm/trisul-scripts/master/lua/frontend_scripts/reassembly/ja3/prints/ja3fingerprint.json",
-   "license": "unstated (public repo)"
   },
   "tz-backward": {
    "file": "tz-backward.json.gz",
