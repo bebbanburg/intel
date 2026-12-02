@@ -1,0 +1,64 @@
+name: publish
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: bebbanburg/bebbanburg
+          path: core
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: core/go.mod
+          cache-dependency-path: core/go.sum
+
+      # Feeds not due yet, or whose source is down, are copied from the latest release.
+      - name: Build bundle
+        env:
+          INTEL_SIGNING_KEY: ${{ secrets.INTEL_SIGNING_KEY }}
+        run: |
+          tag="data-$(date -u +%Y%m%d-%H%M)"
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+          cd core
+          go run ./cmd/bebbanburg feeds export -dir "$GITHUB_WORKSPACE/out" \
+            -prev "https://github.com/$GITHUB_REPOSITORY/releases/latest/download" \
+            -base "https://github.com/$GITHUB_REPOSITORY/releases/download/$tag"
+
+      - name: Publish release
+        run: |
+          gh release create "$TAG" --draft --title "$TAG" --notes "$(sed -n 3p out/SOURCES.md)"
+          gh release upload "$TAG" out/*.json.gz out/manifest.json out/manifest.json.sig
+          gh release edit "$TAG" --draft=false --latest
+
+      # Once a day, so the history stays readable and GitHub keeps the schedule enabled.
+      - name: Commit sources
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != workflow_dispatch ] && [ "$(date -u +%H)" -ge 6 ]; then exit 0; fi
+          cp out/SOURCES.md out/manifest.json .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SOURCES.md manifest.json
+          git diff --cached --quiet || { git commit -qm "Data $TAG" && git push; }
+
+      - name: Prune releases older than a week
+        run: |
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName,createdAt \
+            --jq '.[] | select(.createdAt < (now - 7*86400 | todate)) | .tagName' |
+            while read -r t; do gh release delete "$t" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag; done
