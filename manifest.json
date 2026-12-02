@@ -1,7 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-02T15:21:37Z",
- "base": "https://github.com/bebbanburg/intel/releases/download/data-20261202-1519",
+ "built": "2026-12-02T15:25:33Z",
+ "base": "https://github.com/bebbanburg/intel/releases/download/data-20261202-1523",
  "feeds": {
   "abuseipdb-mirror": {
    "file": "abuseipdb-mirror.json.gz",
