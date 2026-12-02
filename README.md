@@ -2,7 +2,7 @@
 
 Every public list [bebbanburg](https://github.com/bebbanburg/bebbanburg) uses, downloaded,
 parsed and signed every six hours. An install fetches one verified bundle instead of
-contacting each source: a first update takes under a minute instead of four, and the lists'
+contacting each source: a first update takes under two minutes instead of four, and the lists'
 servers see one download every six hours instead of one per install.
 
 Only public data: nothing behind a login, an API key or a paid plan.
