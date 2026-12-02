@@ -2,7 +2,7 @@
 
 Every public list [bebbanburg](https://github.com/bebbanburg/bebbanburg) uses, downloaded,
 parsed and signed every six hours. An install fetches one verified bundle instead of
-contacting each source: a first update takes about a minute instead of four, and the lists'
+contacting each source: a first update takes under a minute instead of four, and the lists'
 servers see one download every six hours instead of one per install.
 
 Only public data: nothing behind a login, an API key or a paid plan.
@@ -38,8 +38,8 @@ Each release is tagged `data-YYYYMMDD-HHMM` and holds:
 | `manifest.json.sig` | base64 Ed25519 signature of the exact bytes of `manifest.json` |
 | `<feed>.json.gz` | the parsed records, the same structure bebbanburg writes to its database; IP ranges are CIDRs, or `lo-hi` when a range is not one |
 
-A feed whose source fails keeps its previous copy, with its original fetch time in the
-manifest. Releases older than a week are deleted.
+A feed whose source fails keeps its previous copy for up to a week, with its original fetch
+time in the manifest. Releases older than a week are deleted.
 
 ## Build your own
 
