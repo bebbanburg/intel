@@ -1,6 +1,6 @@
 # Sources
 
-122 feeds, 5500046 records, built 2026-12-06T00:18:08Z. Every list is public; each keeps its own license.
+122 feeds, 5532170 records, built 2026-12-08T02:21:01Z. Every list is public; each keeps its own license.
 
 | Feed | Kind | Records | License | Source |
 |---|---|---:|---|---|
@@ -59,7 +59,7 @@
 | ips-duckduckbot | bot_ip | 486 | not stated | [duckduckgo.com](https://duckduckgo.com/duckduckbot.json) |
 | ips-google-fetchers | bot_ip | 504 | not stated | [developers.google.com](https://developers.google.com/static/crawling/ipranges/user-triggered-fetchers-google.json) |
 | ips-googlebot | bot_ip | 317 | not stated | [developers.google.com](https://developers.google.com/static/crawling/ipranges/common-crawlers.json) |
-| ai-robots | bots | 211 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/ai-robots-txt/ai.robots.txt/main/robots.json) |
+| ai-robots | bots | 212 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/ai-robots-txt/ai.robots.txt/main/robots.json) |
 | arcjet-bots | bots | 888 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/arcjet/well-known-bots/main/well-known-bots.json) |
 | crawler-user-agents | bots | 1519 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/monperrus/crawler-user-agents/master/crawler-user-agents.json) |
 | crs-scanners | bots | 38 | Apache-2.0 (OWASP CRS) | [raw.githubusercontent.com](https://raw.githubusercontent.com/coreruleset/coreruleset/v4.10.0/rules/scanners-user-agents.data) |
@@ -71,49 +71,49 @@
 | foxio-ja4-mapping | fingerprints | 42 | BSD-3 (JA4) | [raw.githubusercontent.com](https://raw.githubusercontent.com/FoxIO-LLC/ja4/main/ja4plus-mapping.csv) |
 | ja3er-archive-2022-01 | fingerprints | 925 | ja3er.com crowd data (archived) | [web.archive.org](https://web.archive.org/web/20220123045913if_/https://ja3er.com/getAllUasJson) |
 | ja4db-archive-2025-12 | fingerprints | 1222 | FoxIO ja4db (free export at capture time) | [web.archive.org](https://web.archive.org/web/20251203141851if_/https://ja4db.com/api/download/) |
-| pqcrypta-ja4 | fingerprints | 9923 | CC BY 4.0 (pqcrypta.com) | [pqcrypta.com](https://pqcrypta.com/ja4/api.php?q=&class=all&tier=all&sort=default) |
+| pqcrypta-ja4 | fingerprints | 9998 | CC BY 4.0 (pqcrypta.com) | [pqcrypta.com](https://pqcrypta.com/ja4/api.php?q=&class=all&tier=all&sort=default) |
 | published-browsers | fingerprints | 5 | own data | embed://published.jsonl |
 | recorded | fingerprints | 413 | own data | embed://recordings.jsonl |
 | sslbl-ja3 | fingerprints | 97 | CC0 (abuse.ch) | [sslbl.abuse.ch](https://sslbl.abuse.ch/blacklist/ja3_fingerprints.csv) |
 | tls-fingerprint-db-123xiao | fingerprints | 52 | MIT (per README) | [codeload.github.com](https://codeload.github.com/123xiao/tls_fingerprint_db/tar.gz/refs/heads/main) |
-| ipverse-geo | geo | 686453 | CC0-1.0 | [codeload.github.com](https://codeload.github.com/ipverse/geo-ip-blocks/tar.gz/refs/heads/master) |
-| abuseipdb-mirror | ip | 171599 | AbuseIPDB data via borestad mirror (operator-approved) | [raw.githubusercontent.com](https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-30d.ipv4) |
-| aws | ip | 17899 | not stated | [ip-ranges.amazonaws.com](https://ip-ranges.amazonaws.com/ip-ranges.json) |
+| ipverse-geo | geo | 686133 | CC0-1.0 | [codeload.github.com](https://codeload.github.com/ipverse/geo-ip-blocks/tar.gz/refs/heads/master) |
+| abuseipdb-mirror | ip | 174746 | AbuseIPDB data via borestad mirror (operator-approved) | [raw.githubusercontent.com](https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-30d.ipv4) |
+| aws | ip | 17910 | not stated | [ip-ranges.amazonaws.com](https://ip-ranges.amazonaws.com/ip-ranges.json) |
 | azure | ip | 90493 | MIT mirror | [raw.githubusercontent.com](https://raw.githubusercontent.com/femueller/cloud-ip-ranges/refs/heads/master/microsoft-azure-ip-ranges.json) |
-| binarydefense | ip | 511 | free use | [www.binarydefense.com](https://www.binarydefense.com/banlist.txt) |
-| blocklist-de | ip | 22824 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/all.txt) |
-| blocklist-de-apache | ip | 9354 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/apache.txt) |
-| blocklist-de-bots | ip | 2334 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/bots.txt) |
+| binarydefense | ip | 413 | free use | [www.binarydefense.com](https://www.binarydefense.com/banlist.txt) |
+| blocklist-de | ip | 24165 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/all.txt) |
+| blocklist-de-apache | ip | 9518 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/apache.txt) |
+| blocklist-de-bots | ip | 2512 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/bots.txt) |
 | cins-army | ip | 15000 | free use | [cinsscore.com](https://cinsscore.com/list/ci-badguys.txt) |
 | cleantalk-7d | ip | 9233 | via FireHOL | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/cleantalk_7d.ipset) |
 | digitalocean | ip | 1245 | not stated | [digitalocean.com](https://digitalocean.com/geo/google.csv) |
 | fastly | ip | 24 | not stated | [api.fastly.com](https://api.fastly.com/public-ip-list) |
 | feodo-aggressive | ip | 7607 | CC0 (abuse.ch) | [feodotracker.abuse.ch](https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.txt) |
 | feodo-c2 | ip | 5 | CC0 | [feodotracker.abuse.ch](https://feodotracker.abuse.ch/downloads/ipblocklist.txt) |
-| firehol-abusers-30d | ip | 178139 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_abusers_30d.netset) |
-| firehol-level3 | ip | 12901 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level3.netset) |
-| firehol-level4 | ip | 163693 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level4.netset) |
-| firehol-proxies | ip | 2986759 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_proxies.netset) |
+| firehol-abusers-30d | ip | 179138 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_abusers_30d.netset) |
+| firehol-level3 | ip | 13838 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level3.netset) |
+| firehol-level4 | ip | 163903 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level4.netset) |
+| firehol-proxies | ip | 3010499 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_proxies.netset) |
 | firehol-webserver | ip | 976 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_webserver.netset) |
 | gcp | ip | 1153 | not stated | [www.gstatic.com](https://www.gstatic.com/ipranges/cloud.json) |
 | gluetun-servers | ip | 35689 | MIT | [codeload.github.com](https://codeload.github.com/qdm12/gluetun-servers/tar.gz/refs/heads/main) |
-| greensnow | ip | 1871 | free use | [blocklist.greensnow.co](https://blocklist.greensnow.co/greensnow.txt) |
-| hagezi-tif-ips | ip | 34977 | GPL-3.0 | [raw.githubusercontent.com](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/ips/tif.txt) |
+| greensnow | ip | 2357 | free use | [blocklist.greensnow.co](https://blocklist.greensnow.co/greensnow.txt) |
+| hagezi-tif-ips | ip | 34489 | GPL-3.0 | [raw.githubusercontent.com](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/ips/tif.txt) |
 | icloud-private-relay | ip | 285205 | Apple | [mask-api.icloud.com](https://mask-api.icloud.com/egress-ip-ranges.csv) |
 | linode | ip | 5511 | not stated | [geoip.linode.com](https://geoip.linode.com/) |
-| lordalfred-cloud | ip | 7887 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/lord-alfred/ipranges/main/all/ipv4_merged.txt) |
+| lordalfred-cloud | ip | 7884 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/lord-alfred/ipranges/main/all/ipv4_merged.txt) |
 | oracle-cloud | ip | 1345 | not stated | [docs.oracle.com](https://docs.oracle.com/en-us/iaas/tools/public_ip_ranges.json) |
-| proxies-proxifly | ip | 12131 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt) |
+| proxies-proxifly | ip | 12405 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt) |
 | spamhaus-drop-v4 | ip | 1758 | Spamhaus DROP terms | [www.spamhaus.org](https://www.spamhaus.org/drop/drop_v4.json) |
 | spamhaus-drop-v6 | ip | 90 | Spamhaus DROP terms | [www.spamhaus.org](https://www.spamhaus.org/drop/drop_v6.json) |
-| stopforumspam-7d | ip | 15874 | via FireHOL | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/stopforumspam_7d.ipset) |
-| threatfox-ips | ip | 32401 | CC0 (abuse.ch) | [raw.githubusercontent.com](https://raw.githubusercontent.com/elliotwutingfeng/ThreatFox-IOC-IPs/main/ips.txt) |
-| tor-exits | ip | 1286 | not stated | [check.torproject.org](https://check.torproject.org/torbulkexitlist) |
+| stopforumspam-7d | ip | 16349 | via FireHOL | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/stopforumspam_7d.ipset) |
+| threatfox-ips | ip | 33526 | CC0 (abuse.ch) | [raw.githubusercontent.com](https://raw.githubusercontent.com/elliotwutingfeng/ThreatFox-IOC-IPs/main/ips.txt) |
+| tor-exits | ip | 1281 | not stated | [check.torproject.org](https://check.torproject.org/torbulkexitlist) |
 | tor-exits-dan | ip | 2179 | not stated | [www.dan.me.uk](https://www.dan.me.uk/torlist/?exit) |
 | vultr | ip | 496 | not stated | [geofeed.constant.com](https://geofeed.constant.com/?json) |
-| x4b-datacenter-v4 | ip | 46041 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv4.txt) |
-| x4b-datacenter-v6 | ip | 8497 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv6.txt) |
-| x4b-vpn-v4 | ip | 11312 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt) |
+| x4b-datacenter-v4 | ip | 45924 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv4.txt) |
+| x4b-datacenter-v6 | ip | 8492 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv6.txt) |
+| x4b-vpn-v4 | ip | 11309 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt) |
 | p0f | tcp | 91 | LGPL-2.1 (p0f) | [raw.githubusercontent.com](https://raw.githubusercontent.com/p0f/p0f/master/p0f.fp) |
 | satori-tcp | tcp | 320 | GPL-2.0 (Satori) | [raw.githubusercontent.com](https://raw.githubusercontent.com/Ringmast4r/Huginn-Muninn/main/Satori_Fingerprints/json/tcp.json) |
 | crowdsec-backdoors | traps | 204 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/crowdsecurity/sec-lists/master/web/backdoors.txt) |
