@@ -1,14 +1,14 @@
 # Sources
 
-122 feeds, 5532170 records, built 2026-12-08T02:21:01Z. Every list is public; each keeps its own license.
+122 feeds, 5560475 records, built 2026-12-10T03:23:21Z. Every list is public; each keeps its own license.
 
 | Feed | Kind | Records | License | Source |
 |---|---|---:|---|---|
 | iptoasn-v4 | asn_db | 459655 | PDDL | [iptoasn.com](https://iptoasn.com/data/ip2asn-v4.tsv.gz) |
 | iptoasn-v6 | asn_db | 119798 | PDDL | [iptoasn.com](https://iptoasn.com/data/ip2asn-v6.tsv.gz) |
 | bad-asn-list | asn_list | 742 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/brianhama/bad-asn-list/master/bad-asn-list.csv) |
-| ipverse-as-hosting | asn_list | 12414 | CC0-1.0 | [raw.githubusercontent.com](https://raw.githubusercontent.com/ipverse/as-metadata/master/as.json) |
-| spamhaus-asndrop | asn_list | 483 | Spamhaus DROP terms | [www.spamhaus.org](https://www.spamhaus.org/drop/asndrop.json) |
+| ipverse-as-hosting | asn_list | 12420 | CC0-1.0 | [raw.githubusercontent.com](https://raw.githubusercontent.com/ipverse/as-metadata/master/as.json) |
+| spamhaus-asndrop | asn_list | 482 | Spamhaus DROP terms | [www.spamhaus.org](https://www.spamhaus.org/drop/asndrop.json) |
 | arcjet-api-ahrefs-com-v3-public-crawler-ip-ranges | bot_ip | 81 | not stated | [api.ahrefs.com](https://api.ahrefs.com/v3/public/crawler-ip-ranges) |
 | arcjet-api-checklyhq-com-v1-static-ips | bot_ip | 157 | not stated | [api.checklyhq.com](https://api.checklyhq.com/v1/static-ips) |
 | arcjet-api-checklyhq-com-v1-static-ipv6s | bot_ip | 34 | not stated | [api.checklyhq.com](https://api.checklyhq.com/v1/static-ipv6s) |
@@ -16,7 +16,7 @@
 | arcjet-app-keenable-ai-bot-keenablebot-json | bot_ip | 30 | not stated | [app.keenable.ai](https://app.keenable.ai/bot/keenablebot.json) |
 | arcjet-app-statuscake-com-workfloor-locations-php-format-json | bot_ip | 296 | not stated | [app.statuscake.com](https://app.statuscake.com/Workfloor/Locations.php?format=json) |
 | arcjet-cl0q-com-bot-ips-json | bot_ip | 1 | not stated | [cl0q.com](https://cl0q.com/bot/ips.json) |
-| arcjet-claude-com-crawling-bots-json | bot_ip | 14 | not stated | [claude.com](https://claude.com/crawling/bots.json) |
+| arcjet-claude-com-crawling-bots-json | bot_ip | 15 | not stated | [claude.com](https://claude.com/crawling/bots.json) |
 | arcjet-conare-ai-conarebot-json | bot_ip | 4 | not stated | [conare.ai](https://conare.ai/conarebot.json) |
 | arcjet-core-telegram-org-resources-cidr-txt | bot_ip | 14 | not stated | [core.telegram.org](https://core.telegram.org/resources/cidr.txt) |
 | arcjet-dash-cookiehub-com-scanner-ip-json | bot_ip | 3 | not stated | [dash.cookiehub.com](https://dash.cookiehub.com/scanner-ip/json) |
@@ -38,7 +38,7 @@
 | arcjet-reflection-ai-bot-ips-json | bot_ip | 2 | not stated | [reflection.ai](https://reflection.ai/bot/ips.json) |
 | arcjet-river-ai-riverbot-json | bot_ip | 100 | not stated | [river.ai](https://river.ai/riverbot.json) |
 | arcjet-s3-amazonaws-com-nr-synthetics-assets-nat-ip-dnsname-production-ip-ranges-json | bot_ip | 63 | not stated | [s3.amazonaws.com](https://s3.amazonaws.com/nr-synthetics-assets/nat-ip-dnsname/production/ip-ranges.json) |
-| arcjet-search-isonai-com-bot-ips-json | bot_ip | 5 | not stated | [search.isonai.com](https://search.isonai.com/bot/ips.json) |
+| arcjet-search-isonai-com-bot-ips-json | bot_ip | 6 | not stated | [search.isonai.com](https://search.isonai.com/bot/ips.json) |
 | arcjet-sentry-io-api-0-uptime-ips | bot_ip | 12 | not stated | [sentry.io](https://sentry.io/api/0/uptime-ips/) |
 | arcjet-sofya-co-bot-ips-json | bot_ip | 4 | not stated | [sofya.co](https://sofya.co/bot/ips.json) |
 | arcjet-sofya-co-bot-user-ips-json | bot_ip | 1 | not stated | [sofya.co](https://sofya.co/bot/user-ips.json) |
@@ -67,53 +67,53 @@
 | ipverse-monitoring | bots | 17 | CC0-1.0 | [raw.githubusercontent.com](https://raw.githubusercontent.com/ipverse/bot-ip-blocks/master/monitoring.json) |
 | matomo-bots | bots | 850 | LGPL-3.0 | [raw.githubusercontent.com](https://raw.githubusercontent.com/matomo-org/device-detector/master/regexes/bots.yml) |
 | nginx-bad-bots | bots | 697 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker/master/_generator_lists/bad-user-agents.list) |
-| curl-impersonate-signatures | fingerprints | 52 | MIT | [api.github.com](https://api.github.com/repos/lexiforest/curl-impersonate/contents/tests/signatures) |
+| curl-impersonate-signatures | fingerprints | 51 | MIT | [api.github.com](https://api.github.com/repos/lexiforest/curl-impersonate/contents/tests/signatures) |
 | foxio-ja4-mapping | fingerprints | 42 | BSD-3 (JA4) | [raw.githubusercontent.com](https://raw.githubusercontent.com/FoxIO-LLC/ja4/main/ja4plus-mapping.csv) |
 | ja3er-archive-2022-01 | fingerprints | 925 | ja3er.com crowd data (archived) | [web.archive.org](https://web.archive.org/web/20220123045913if_/https://ja3er.com/getAllUasJson) |
 | ja4db-archive-2025-12 | fingerprints | 1222 | FoxIO ja4db (free export at capture time) | [web.archive.org](https://web.archive.org/web/20251203141851if_/https://ja4db.com/api/download/) |
-| pqcrypta-ja4 | fingerprints | 9998 | CC BY 4.0 (pqcrypta.com) | [pqcrypta.com](https://pqcrypta.com/ja4/api.php?q=&class=all&tier=all&sort=default) |
+| pqcrypta-ja4 | fingerprints | 10092 | CC BY 4.0 (pqcrypta.com) | [pqcrypta.com](https://pqcrypta.com/ja4/api.php?q=&class=all&tier=all&sort=default) |
 | published-browsers | fingerprints | 5 | own data | embed://published.jsonl |
 | recorded | fingerprints | 413 | own data | embed://recordings.jsonl |
 | sslbl-ja3 | fingerprints | 97 | CC0 (abuse.ch) | [sslbl.abuse.ch](https://sslbl.abuse.ch/blacklist/ja3_fingerprints.csv) |
 | tls-fingerprint-db-123xiao | fingerprints | 52 | MIT (per README) | [codeload.github.com](https://codeload.github.com/123xiao/tls_fingerprint_db/tar.gz/refs/heads/main) |
-| ipverse-geo | geo | 686133 | CC0-1.0 | [codeload.github.com](https://codeload.github.com/ipverse/geo-ip-blocks/tar.gz/refs/heads/master) |
-| abuseipdb-mirror | ip | 174746 | AbuseIPDB data via borestad mirror (operator-approved) | [raw.githubusercontent.com](https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-30d.ipv4) |
-| aws | ip | 17910 | not stated | [ip-ranges.amazonaws.com](https://ip-ranges.amazonaws.com/ip-ranges.json) |
+| ipverse-geo | geo | 686704 | CC0-1.0 | [codeload.github.com](https://codeload.github.com/ipverse/geo-ip-blocks/tar.gz/refs/heads/master) |
+| abuseipdb-mirror | ip | 178958 | AbuseIPDB data via borestad mirror (operator-approved) | [raw.githubusercontent.com](https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/main/abuseipdb-s100-30d.ipv4) |
+| aws | ip | 17921 | not stated | [ip-ranges.amazonaws.com](https://ip-ranges.amazonaws.com/ip-ranges.json) |
 | azure | ip | 90493 | MIT mirror | [raw.githubusercontent.com](https://raw.githubusercontent.com/femueller/cloud-ip-ranges/refs/heads/master/microsoft-azure-ip-ranges.json) |
-| binarydefense | ip | 413 | free use | [www.binarydefense.com](https://www.binarydefense.com/banlist.txt) |
-| blocklist-de | ip | 24165 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/all.txt) |
-| blocklist-de-apache | ip | 9518 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/apache.txt) |
-| blocklist-de-bots | ip | 2512 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/bots.txt) |
+| binarydefense | ip | 858 | free use | [www.binarydefense.com](https://www.binarydefense.com/banlist.txt) |
+| blocklist-de | ip | 27030 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/all.txt) |
+| blocklist-de-apache | ip | 9824 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/apache.txt) |
+| blocklist-de-bots | ip | 5511 | free use | [lists.blocklist.de](https://lists.blocklist.de/lists/bots.txt) |
 | cins-army | ip | 15000 | free use | [cinsscore.com](https://cinsscore.com/list/ci-badguys.txt) |
 | cleantalk-7d | ip | 9233 | via FireHOL | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/cleantalk_7d.ipset) |
 | digitalocean | ip | 1245 | not stated | [digitalocean.com](https://digitalocean.com/geo/google.csv) |
 | fastly | ip | 24 | not stated | [api.fastly.com](https://api.fastly.com/public-ip-list) |
 | feodo-aggressive | ip | 7607 | CC0 (abuse.ch) | [feodotracker.abuse.ch](https://feodotracker.abuse.ch/downloads/ipblocklist_aggressive.txt) |
 | feodo-c2 | ip | 5 | CC0 | [feodotracker.abuse.ch](https://feodotracker.abuse.ch/downloads/ipblocklist.txt) |
-| firehol-abusers-30d | ip | 179138 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_abusers_30d.netset) |
-| firehol-level3 | ip | 13838 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level3.netset) |
-| firehol-level4 | ip | 163903 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level4.netset) |
-| firehol-proxies | ip | 3010499 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_proxies.netset) |
+| firehol-abusers-30d | ip | 177572 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_abusers_30d.netset) |
+| firehol-level3 | ip | 14121 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level3.netset) |
+| firehol-level4 | ip | 168734 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level4.netset) |
+| firehol-proxies | ip | 3022126 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_proxies.netset) |
 | firehol-webserver | ip | 976 | per-source | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_webserver.netset) |
-| gcp | ip | 1153 | not stated | [www.gstatic.com](https://www.gstatic.com/ipranges/cloud.json) |
+| gcp | ip | 1163 | not stated | [www.gstatic.com](https://www.gstatic.com/ipranges/cloud.json) |
 | gluetun-servers | ip | 35689 | MIT | [codeload.github.com](https://codeload.github.com/qdm12/gluetun-servers/tar.gz/refs/heads/main) |
-| greensnow | ip | 2357 | free use | [blocklist.greensnow.co](https://blocklist.greensnow.co/greensnow.txt) |
-| hagezi-tif-ips | ip | 34489 | GPL-3.0 | [raw.githubusercontent.com](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/ips/tif.txt) |
-| icloud-private-relay | ip | 285205 | Apple | [mask-api.icloud.com](https://mask-api.icloud.com/egress-ip-ranges.csv) |
+| greensnow | ip | 2302 | free use | [blocklist.greensnow.co](https://blocklist.greensnow.co/greensnow.txt) |
+| hagezi-tif-ips | ip | 35314 | GPL-3.0 | [raw.githubusercontent.com](https://raw.githubusercontent.com/hagezi/dns-blocklists/main/ips/tif.txt) |
+| icloud-private-relay | ip | 285210 | Apple | [mask-api.icloud.com](https://mask-api.icloud.com/egress-ip-ranges.csv) |
 | linode | ip | 5511 | not stated | [geoip.linode.com](https://geoip.linode.com/) |
-| lordalfred-cloud | ip | 7884 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/lord-alfred/ipranges/main/all/ipv4_merged.txt) |
+| lordalfred-cloud | ip | 7889 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/lord-alfred/ipranges/main/all/ipv4_merged.txt) |
 | oracle-cloud | ip | 1345 | not stated | [docs.oracle.com](https://docs.oracle.com/en-us/iaas/tools/public_ip_ranges.json) |
-| proxies-proxifly | ip | 12405 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt) |
-| spamhaus-drop-v4 | ip | 1758 | Spamhaus DROP terms | [www.spamhaus.org](https://www.spamhaus.org/drop/drop_v4.json) |
+| proxies-proxifly | ip | 10743 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt) |
+| spamhaus-drop-v4 | ip | 1756 | Spamhaus DROP terms | [www.spamhaus.org](https://www.spamhaus.org/drop/drop_v4.json) |
 | spamhaus-drop-v6 | ip | 90 | Spamhaus DROP terms | [www.spamhaus.org](https://www.spamhaus.org/drop/drop_v6.json) |
-| stopforumspam-7d | ip | 16349 | via FireHOL | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/stopforumspam_7d.ipset) |
-| threatfox-ips | ip | 33526 | CC0 (abuse.ch) | [raw.githubusercontent.com](https://raw.githubusercontent.com/elliotwutingfeng/ThreatFox-IOC-IPs/main/ips.txt) |
-| tor-exits | ip | 1281 | not stated | [check.torproject.org](https://check.torproject.org/torbulkexitlist) |
-| tor-exits-dan | ip | 2179 | not stated | [www.dan.me.uk](https://www.dan.me.uk/torlist/?exit) |
+| stopforumspam-7d | ip | 15153 | via FireHOL | [raw.githubusercontent.com](https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/stopforumspam_7d.ipset) |
+| threatfox-ips | ip | 37135 | CC0 (abuse.ch) | [raw.githubusercontent.com](https://raw.githubusercontent.com/elliotwutingfeng/ThreatFox-IOC-IPs/main/ips.txt) |
+| tor-exits | ip | 1321 | not stated | [check.torproject.org](https://check.torproject.org/torbulkexitlist) |
+| tor-exits-dan | ip | 2198 | not stated | [www.dan.me.uk](https://www.dan.me.uk/torlist/?exit) |
 | vultr | ip | 496 | not stated | [geofeed.constant.com](https://geofeed.constant.com/?json) |
-| x4b-datacenter-v4 | ip | 45924 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv4.txt) |
-| x4b-datacenter-v6 | ip | 8492 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv6.txt) |
-| x4b-vpn-v4 | ip | 11309 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt) |
+| x4b-datacenter-v4 | ip | 45916 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv4.txt) |
+| x4b-datacenter-v6 | ip | 8509 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/datacenter/ipv6.txt) |
+| x4b-vpn-v4 | ip | 11323 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/X4BNet/lists_vpn/main/output/vpn/ipv4.txt) |
 | p0f | tcp | 91 | LGPL-2.1 (p0f) | [raw.githubusercontent.com](https://raw.githubusercontent.com/p0f/p0f/master/p0f.fp) |
 | satori-tcp | tcp | 320 | GPL-2.0 (Satori) | [raw.githubusercontent.com](https://raw.githubusercontent.com/Ringmast4r/Huginn-Muninn/main/Satori_Fingerprints/json/tcp.json) |
 | crowdsec-backdoors | traps | 204 | MIT | [raw.githubusercontent.com](https://raw.githubusercontent.com/crowdsecurity/sec-lists/master/web/backdoors.txt) |
